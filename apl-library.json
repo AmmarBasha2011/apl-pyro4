@@ -3,7 +3,7 @@
  "package": "Pyro4",
  "version": "1.0.0",
  "title": "مكتبة pyro4 للغة APL",
- "description": "مكتبة Pyro4 للغة APL. كلمات عربية للغة APL تلف حزمة Pyro4.",
+ "description": "استدعاء كائنات بعيدة موزّعة بأسماء عربية: الخوادم والأسماء والأخطاء.",
  "entry": "pyro4_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
